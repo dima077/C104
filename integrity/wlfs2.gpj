@@ -1,0 +1,8 @@
+#!gbuild
+[Project]
+	-I../../../../bsp/
+	-DLARGE_FLASH
+	-Wformat
+libwlfs2iodev.gpj		[Library]
+libwlfs2iodev-noformat.gpj		[Library]
+libwlfs2_format.gpj		[Library]

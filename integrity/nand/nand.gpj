@@ -1,0 +1,6 @@
+#!gbuild
+[Subproject]
+nand.c
+nand.h
+smartmedia.c
+k9f1g.c

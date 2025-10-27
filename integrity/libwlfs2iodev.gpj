@@ -1,0 +1,21 @@
+#!gbuild
+[Library]
+	-Inand
+	-I../indep
+	:sourceDir=nand
+	:sourceDir=../indep
+	--diag_error 144
+	--prototype_errors
+        #-Wshadow
+	-Wimplicit-int
+	--use_before_set_warnings
+	-nodotciscxx
+	-DENABLE_FORMAT
+wlfs2-indep.gpj
+nand.gpj
+wlfs2iodev.c
+wlfs2iodev.h
+wlfs2formatdev.c
+flash_chip.c
+flash_chip.h
+wlfs2-formatter.c

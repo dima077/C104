@@ -1,0 +1,9 @@
+#!gbuild
+[Library]
+	-I.
+	-I../indep
+	:sourceDir=.
+	:sourceDir=../indep
+	-DENABLE_FORMAT
+wlfs2_format.c
+

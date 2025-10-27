@@ -1,0 +1,20 @@
+#!gbuild
+[Subproject]
+	-DUSE_PRECOMPUTED_TABLES
+	-I../indep
+	:sourceDir=../indep
+wlfs2-blockset.c
+wlfs2-blockset.h
+wlfs2-clusterlist.c
+wlfs2-clusterlist.h
+wlfs2-ecc.c
+	-Ospeed
+wlfs2-ecc.h
+wlfs2-logical.c
+wlfs2-logical.h
+wlfs2-memory.c
+wlfs2-memory.h
+wlfs2-physical.c
+wlfs2-physical.h
+wlfs_splay.c
+wlfs_splay.h

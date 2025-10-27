@@ -1,0 +1,12 @@
+Kernel
+        Filename                DynamicDownload
+EndKernel
+
+
+Relocatable
+	Filename 	wlfs2_format_vel_as
+	Task Initial
+		StartIt 	true
+	EndTask
+EndRelocatable
+

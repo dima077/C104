@@ -1,0 +1,10 @@
+#!gbuild
+[INTEGRITY Application]
+	-I.
+	:sourceDir=.
+	-I../indep
+	:sourceDir=../indep
+	-non_shared
+	:noSelfDepend
+wlfs2_format_as.gpj		[Program]
+wlfs2_format.int

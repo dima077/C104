@@ -1,0 +1,14 @@
+Kernel
+        Filename                DynamicDownload
+EndKernel
+
+
+AddressSpace
+	Filename 	wlfs2_format_as
+	MemoryPoolSize	0x40000
+	Language 	C
+	Task Initial
+		StartIt 	true
+	EndTask
+EndAddressSpace
+

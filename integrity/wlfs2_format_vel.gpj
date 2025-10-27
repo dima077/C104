@@ -1,0 +1,13 @@
+#!gbuild
+[INTEGRITY Application]
+	-I.
+	:sourceDir=.
+	-I../indep
+	:sourceDir=../indep
+	-irel
+	-stdlib
+	-non_shared
+	:noSelfDepend
+	-dyload=kernel-nand-test
+wlfs2_format_vel_as.gpj		[Program]
+wlfs2_format_vel.int

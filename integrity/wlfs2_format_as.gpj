@@ -1,0 +1,12 @@
+#!gbuild
+[Program]
+	-I.
+	:sourceDir=.
+	-I../../ffs/util/
+	:sourceDir=../../ffs/util
+	-lwlfs2_format
+	-lsocket
+	-livfs
+	-lnewfs_ffs
+wlfs2_format_main.c
+parseargs.c

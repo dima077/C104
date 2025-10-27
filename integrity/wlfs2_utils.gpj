@@ -1,0 +1,6 @@
+#!gbuild
+[Project]
+	-I.
+	:sourceDir=.
+wlfs2_format.gpj		[INTEGRITY Application]
+#wlfs2_format_vel.gpj		[INTEGRITY Application]
